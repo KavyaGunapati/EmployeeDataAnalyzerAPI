@@ -1,0 +1,12 @@
+[
+  {
+    "name": "John Doe",
+    "department": "IT",
+    "skills": [ "C#", "ASP.NET Core", "SQL" ]
+  },
+  {
+    "name": "Jane Smith",
+    "department": "HR",
+    "skills": [ "Communication", "Recruitment" ]
+  }
+]
